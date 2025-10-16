@@ -47,5 +47,5 @@ tqdm>=4.66.0          # Progress bars
 pyyaml>=6.0.2         # Config files
 
 # Optional: Advanced Analysis
-# torch>=2.4.0        # If doing neural analysis
-# transformers>=4.44.0  # If analyzing model internals
+torch>=2.4.0        # If doing neural analysis
+transformers>=4.44.0  # If analyzing model internals
