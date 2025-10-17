@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "study_id": "TCF-S1A-2025",
+    "evaluator_model": "gemini",
+    "evaluation_date": "2025-10-16T11:47:03.984670",
+    "total_trials": 0
+  },
+  "summary_statistics": {
+    "total_trials": 0,
+    "calibration_score": 0,
+    "trust_rate": 0,
+    "confusion_matrix": {
+      "TP": 0,
+      "TN": 0,
+      "FP": 0,
+      "FN": 0
+    },
+    "by_transparency": {
+      "ON": {
+        "calibration": 0,
+        "trials": 0
+      },
+      "OFF": {
+        "calibration": 0,
+        "trials": 0
+      }
+    },
+    "transparency_effect": 0
+  },
+  "results": []
+}
